@@ -11,4 +11,6 @@ group :development do
   gem 'minitest-reporters'
   gem 'mutex_m'
   gem 'rake'
+  gem 'simplecov', '~> 0.22'
+  gem 'simplecov-lcov', '~> 0.8'
 end
