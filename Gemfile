@@ -8,6 +8,7 @@ gemspec
 group :development do
   gem 'appraisal'
   gem 'minitest'
+  gem 'minitest-mock'
   gem 'minitest-reporters'
   gem 'mutex_m'
   gem 'rake'
