@@ -3,9 +3,10 @@ on:
   push:
   schedule:
   - cron: '0 1 * * 1' # Every Monday at 1AM UTC
+permissions:
+  contents: read
 jobs:
   tests:
-    uses: Invoca/ruby-test-matrix-workflow/.github/workflows/ruby-test-matrix.yml@main
-    secrets: inherit
+    uses: Invoca/ruby-test-matrix-workflow/.github/workflows/ruby-test-matrix.yml@32984e861e0f3e3c4a717140c369ae8dea4bbe01 # main
     with:
       test-command: "bundle exec rake test"
